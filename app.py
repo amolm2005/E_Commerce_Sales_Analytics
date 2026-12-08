@@ -194,4 +194,4 @@ summary = pd.DataFrame({
 st.dataframe(summary, use_container_width=True)
 
 st.markdown("---")
-st.caption("Developed by Ammu Akku Kings | ")
+st.caption("Developed by A | ")
